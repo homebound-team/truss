@@ -1,3 +1,9 @@
+## [2.34.0](https://github.com/homebound-team/truss/compare/v2.33.6...v2.34.0) (2026-12-03)
+
+### Features
+
+* Add OverflowWrap property ([#330](https://github.com/homebound-team/truss/issues/330)) ([5962bb8](https://github.com/homebound-team/truss/commit/5962bb85c6ce8cc9418b5528245a868b46cfe27d))
+
 ## [2.33.6](https://github.com/homebound-team/truss/compare/v2.33.5...v2.33.6) (2026-10-16)
 
 ### Bug Fixes
