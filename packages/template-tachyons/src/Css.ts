@@ -1632,6 +1632,24 @@ class CssBuilder<T extends Properties, S extends StyleKind = "buildtime"> {
     return this.add("overflowX", value);
   }
 
+  // overflowWrap
+  /** Sets `overflowWrap: "normal"`. */
+  get ovwn() {
+    return this.add("overflowWrap", "normal");
+  }
+  /** Sets `overflowWrap: "break-word"`. */
+  get ovwbw() {
+    return this.add("overflowWrap", "break-word");
+  }
+  /** Sets `overflowWrap: "anywhere"`. */
+  get ovwa() {
+    return this.add("overflowWrap", "anywhere");
+  }
+  /** Sets `overflowWrap: value`. */
+  ovw(value: Properties["overflowWrap"]) {
+    return this.add("overflowWrap", value);
+  }
+
   // pointerEvents
   /** Sets `pointerEvents: "none"`. */
   get pen() {

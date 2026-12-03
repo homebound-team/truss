@@ -149,6 +149,38 @@ describe("transform", () => {
     );
   });
 
+  test("static chain: Css.ovwbw.$", () => {
+    expectTrussTransform(`
+      import { Css } from "./Css";
+      const s = Css.ovwbw.$;
+    `).toHaveTrussOutput(
+      `
+      const s = { overflowWrap: "ovwbw" };
+    `,
+      `
+      .ovwbw {
+        overflow-wrap: break-word;
+      }
+    `,
+    );
+  });
+
+  test('param chain: Css.ovw("anywhere").$', () => {
+    expectTrussTransform(`
+      import { Css } from "./Css";
+      const s = Css.ovw("anywhere").$;
+    `).toHaveTrussOutput(
+      `
+      const s = { overflowWrap: "ovwa" };
+    `,
+      `
+      .ovwa {
+        overflow-wrap: anywhere;
+      }
+    `,
+    );
+  });
+
   test("keeps runtime import rewrites on the former Css import line", () => {
     const output = transformTruss(
       `

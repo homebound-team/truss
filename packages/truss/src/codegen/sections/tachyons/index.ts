@@ -28,6 +28,7 @@ import { objectFit } from "./objectFit";
 import { opacity } from "./opacity";
 import { outline } from "./outlines";
 import { overflow } from "./overflow";
+import { overflowWrap } from "./overflowWrap";
 import { pointerEvents } from "./pointerEvents";
 import { position } from "./position";
 import { resize } from "./resize";
@@ -84,6 +85,7 @@ export const defaultSections = {
   opacity,
   outline,
   overflow,
+  overflowWrap,
   pointerEvents,
   position,
   resize,
